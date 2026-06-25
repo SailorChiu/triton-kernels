@@ -1,0 +1,4 @@
+# Developed/tested with these exact versions on an RTX 4060 Laptop (WSL2, CUDA 12.1).
+# A CUDA-capable GPU is required.
+torch==2.5.1
+triton==3.1.0

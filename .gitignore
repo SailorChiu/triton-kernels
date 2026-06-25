@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.triton/
+*.ptx
+*.cubin
+.venv/
+.idea/
+.vscode/
